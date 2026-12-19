@@ -1,0 +1,33 @@
+PASS  data          4 rows
+PASS  probe         8 rows
+PASS  seeds         6 rows
+PASS  history       6 rows
+PASS  offsets       4 rows
+PASS  signal       10 rows
+PASS  diagnosis     6 rows
+PASS  boxing       11 rows
+PASS  repeat        4 rows
+PASS  aligned       6 rows
+Pong mean on-time, exact, balanced, early, late, miss, standard, perturbed (%)
+ft_none      55.0 52.4 53.7 13.1 7.3 24.6 71.6 37.2
+mem_re       64.4 59.7 61.5 8.1 25.6 1.9 77.7 50.1
+framepack    70.4 64.9 67.3 8.4 15.7 5.4 76.1 64.3
+ctx32        74.3 67.2 69.4 8.5 12.2 5.0 82.6 65.4
+ctx32_a4     69.5 64.4 65.9 7.9 14.3 8.3 76.8 61.6
+ctx32_mask4  73.6 67.9 69.3 7.9 12.8 5.8 81.8 64.7
+RE gain 9.34 points, SD 6.30
+Noise minus TF (points) replay -9.4 -25.0 -25.7
+Noise minus TF (points) __policy 0.5 -35.2 -3.0
+PASS  paired comparisons, episode bootstrap, detector checks and edits
+tf_k1                718 first dips, 698 immediately sustained
+tf_k1_s1             768 first dips, 756 immediately sustained
+tf_k1_s2             660 first dips, 624 immediately sustained
+tf_k1 black boxer replay: 69.9% dip, 96.8% sustained given a dip
+tf_noise35_k1        621 first dips, 592 immediately sustained
+tf_noise35_k1_s1     535 first dips, 495 immediately sustained
+tf_noise35_k1_s2     380 first dips, 357 immediately sustained
+tf_noise35_k1 black boxer replay: 50.0% dip, 94.0% sustained given a dip
+PASS  15 checkpoint records, paired Pong changes and delay-specific accuracy
+PASS  9 paired shift tests, visibility, centroids and mean response
+PASS  replay and policy seed differences, per-start counts, fighter identity and sensitivity summaries
+PASS  training metadata, offsets, detectors, edit and burn-in estimates, position and recovery

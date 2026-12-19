@@ -1,0 +1,5 @@
+game,split,standard,perturbed,steps
+Pong,train,22,46,100149
+Pong,test,14,12,41599
+Boxing,train,43,21,100534
+Boxing,test,24,4,41273
